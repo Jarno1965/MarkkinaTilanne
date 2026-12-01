@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aamun markkinakatsaus</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1f2733;
+    --muted: #5c6a7a;
+    --border: #e2e8f0;
+    --up: #157347;
+    --down: #c0293a;
+    --accent: #0b5d9e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  .wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 24px 18px 48px;
+  }
+  header.top {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+  }
+  header.top h1 {
+    margin: 0 0 4px;
+    font-size: 1.7rem;
+    letter-spacing: -0.02em;
+  }
+  header.top .sub {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .highlight {
+    background: linear-gradient(135deg, #e8f1fb 0%, #f0f7ff 100%);
+    border-left: 6px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .highlight h2 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+  }
+  .highlight p { margin: 0; font-size: 1rem; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  }
+  section h2 {
+    margin: 0 0 12px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  section h3 {
+    margin: 16px 0 6px;
+    font-size: 1rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .up { color: var(--up); font-weight: 600; }
+  .down { color: var(--down); font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 4px;
+    font-size: 0.95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  td.num { text-align: right; white-space: nowrap; }
+  .note {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #eef2f7;
+    color: var(--muted);
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+  @media (max-width: 520px) {
+    body { font-size: 15px; }
+    header.top h1 { font-size: 1.4rem; }
+    section { padding: 15px 14px; }
+    th, td { padding: 7px 6px; font-size: 0.88rem; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#f1f5f9;border-bottom:1px solid #cbd5e1;color:#475569;font:14px/1.4 Arial,sans-serif;padding:8px 16px;text-align:center;">Raportti luotu: tiistai 1.12.2026 klo 09:00:05</div>
+<div class="wrap">
+
+  <header class="top">
+    <h1>Aamun markkinakatsaus</h1>
+    <div class="sub">Tiistai 1.12.2026 &middot; Helsingin pörssi avautuu klo 10.00</div>
+  </header>
+
+  <div class="highlight">
+    <h2>Aamun tärkein markkina-ajuri</h2>
+    <p>
+      Teknologia- ja tekoälyvetoinen elpyminen jatkuu ja ohjaa Euroopan ja Helsingin avausta.
+      Wall Streetillä <a href="https://finance.yahoo.com/quote/GOOGL/" target="_blank" rel="noopener noreferrer">Alphabet</a>
+      nousi 7,35 % ja <a href="https://finance.yahoo.com/quote/AVGO/" target="_blank" rel="noopener noreferrer">Broadcom</a>
+      3,83 %, mikä veti <a href="https://finance.yahoo.com/quote/%5EIXIC/" target="_blank" rel="noopener noreferrer">Nasdaq Composite</a>
+      -indeksin 1,45 %:n nousuun. Aasiassa erityisesti puolijohdekysyntä on tukenut Etelä-Korean
+      <a href="https://finance.yahoo.com/quote/%5EKS11/" target="_blank" rel="noopener noreferrer">KOSPI</a>-indeksiä, joka sulkeutui 1,21 % plussalle.
+      Markkinoilla seurataan lisäksi jännitteisesti Nvidia-toimitusjohtaja Jensen Huangin kongressikuulemisia, joiden odotetaan
+      tuovan volatiliteettia tekoälykaupankäyntiin. Saatavilla olevan tiedon mukaan Huangin on määrä esiintyä kongressissa tällä viikolla.
+    </p>
+  </div>
+
+  <section>
+    <h2>Helsingin pörssi ja kotimaiset yhtiöt</h2>
+    <p>
+      <a href="https://finance.yahoo.com/quote/%5EOMXH25/" target="_blank" rel="noopener noreferrer">OMX Helsinki 25</a> -indeksi
+      oli edellisen kauppapäivän päätöksessä 6 091,40 pistettä, eli <span class="up">+0,52 %</span> (luku ja muutos edelliseltä kauppapäivältä 30.11.2026).
+      Helsingin pörssi ei ole vielä avautunut, joten kyseessä on edellisen pörssipäivän päätösluku, ei tämän aamun avausennuste.
+    </p>
+    <p>
+      Viimeisimmän kauppapäivän selvimmät nousijat kotimaisista yhtiöistä olivat
+      <a href="https://finance.yahoo.com/quote/NOKIA.HE/" target="_blank" rel="noopener noreferrer">Nokia</a> <span class="up">+5,63 %</span>,
+      <a href="https://finance.yahoo.com/quote/FIA1S.HE/" target="_blank" rel="noopener noreferrer">Finnair</a> <span class="up">+4,17 %</span> ja
+      <a href="https://finance.yahoo.com/quote/WRT1V.HE/" target="_blank" rel="noopener noreferrer">Wärtsilä</a> <span class="up">+2,81 %</span>.
+      Laskijoita olivat puolestaan
+      <a href="https://finance.yahoo.com/quote/TYRES.HE/" target="_blank" rel="noopener noreferrer">Nokian Renkaat</a> <span class="down">−2,45 %</span>,
+      <a href="https://finance.yahoo.com/quote/METSB.HE/" target="_blank" rel="noopener noreferrer">Metsä Board</a> <span class="down">−2,42 %</span> ja
+      <a href="https://finance.yahoo.com/quote/ORNBV.HE/" target="_blank" rel="noopener noreferrer">Orion</a> <span class="down">−2,23 %</span>.
+      Kaikki luvut ovat viimeisimmältä kauppapäivältä 30.11.2026.
+    </p>
+    <p>
+      Euroopan laajuisista indekseistä
+      <a href="https://finance.yahoo.com/quote/%5ESTOXX/" target="_blank" rel="noopener noreferrer">STOXX Europe 600</a> oli edellisessä päätöksessä
+      643,92 pistettä (<span class="up">+0,01 %</span>) ja
+      <a href="https://finance.yahoo.com/quote/%5EOMX/" target="_blank" rel="noopener noreferrer">OMX Stockholm 30</a> 3 308,16 pistettä
+      (<span class="up">+0,32 %</span>). Saksassa <a href="https://finance.yahoo.com/quote/%5EGDAXI/" target="_blank" rel="noopener noreferrer">DAX</a>
+      päätyi 25 373,68 pisteeseen (<span class="down">−0,27 %</span>) ja Britanniassa
+      <a href="https://finance.yahoo.com/quote/%5EFTSE/" target="_blank" rel="noopener noreferrer">FTSE 100</a> 10 695,16 pisteeseen
+      (<span class="down">−0,03 %</span>). Nämäkin luvut ovat edelliseltä kauppapäivältä.
+    </p>
+    <p class="note">
+      Saatavilla olevan tiedon mukaan kotimaisista yhtiöistä ei ole vielä tuoreita pörssitiedotteita tai tulosjulkistuksia,
+      jotka selittäisivät yksittäisten osakkeiden liikkeitä.
+    </p>
+  </section>
+
+  <section>
+    <h2>Aasian pörssit</h2>
+    <p>
+      Aasian markkinat olivat avaustensa jälkeen kaksijakoiset. Japanissa
+      <a href="https://finance.yahoo.com/quote/%5EN225/" target="_blank" rel="noopener noreferrer">Nikkei 225</a> sulkeutui 60 355,85 pisteeseen
+      (<span class="up">+0,47 %</span>) ja Etelä-Koreassa
+      <a href="https://finance.yahoo.com/quote/%5EKS11/" target="_blank" rel="noopener noreferrer">KOSPI</a> 5 284,58 pisteeseen
+      (<span class="up">+1,21 %</span>). Etelä-Korean vienti ylsi saatavilla olevan tiedon mukaan marraskuussa ennätykselliseen
+      121,64 miljardiin dollariin.
+    </p>
+    <p>
+      Kiinan ja Hongkongin markkinat eivät sen sijaan osallistuneet nousuun.
+      <a href="https://finance.yahoo.com/quote/%5EHSI/" target="_blank" rel="noopener noreferrer">Hang Seng</a> oli aamun kaupankäynnissä
+      22 759,68 pisteessä (<span class="down">−0,62 %</span>) ja Manner-Kiinan
+      <a href="https://finance.yahoo.com/quote/000001.SS/" target="_blank" rel="noopener noreferrer">Shanghai Composite</a> 3 648,41 pisteessä
+      (<span class="down">−0,71 %</span>). <a href="https://finance.yahoo.com/quote/000300.SS/" target="_blank" rel="noopener noreferrer">CSI 300</a>
+      -indeksi oli 4 077,28 pisteessä (<span class="down">−0,90 %</span>). Hang Seng oli vielä avoinna, muut indeksit sulkeutuivat aamun aikana.
+    </p>
+    <p>
+      Laajemmin tunnelmaa tukivat teknologiaosakkeiden ja erityisesti puolijohdekysynnän vahvuus sekä parantunut kiinnostus
+      tekoälyyn liittyviin osakkeisiin.
+    </p>
+  </section>
+
+  <section>
+    <h2>USA:n futuurit ja Wall Street</h2>
+    <p>
+      Yhdysvaltain osakefutuurit olivat aamulla lähes paikallaan.
+      <a href="https://finance.yahoo.com/quote/ES%3DF/" target="_blank" rel="noopener noreferrer">S&amp;P 500 -futuuri</a> oli 7 356,50 pisteessä
+      (<span class="up">+0,07 %</span>) ja <a href="https://finance.yahoo.com/quote/NQ%3DF/" target="_blank" rel="noopener noreferrer">Nasdaq 100 -futuuri</a>
+      27 065 pisteessä (<span class="down">−0,13 %</span>).
+    </p>
+    <p>
+      Maanantain päätösluvuissa teknologiavetoinen nousu oli selvästi näkyvissä:
+      <a href="https://finance.yahoo.com/quote/%5EIXIC/" target="_blank" rel="noopener noreferrer">Nasdaq Composite</a> nousi 24 479,21 pisteeseen
+      (<span class="up">+1,45 %</span>), <a href="https://finance.yahoo.com/quote/%5EGSPC/" target="_blank" rel="noopener noreferrer">S&amp;P 500</a>
+      7 344,73 pisteeseen (<span class="up">+0,65 %</span>) ja
+      <a href="https://finance.yahoo.com/quote/%5EDJI/" target="_blank" rel="noopener noreferrer">Dow Jones</a> 50 823,73 pisteeseen
+      (<span class="up">+0,10 %</span>). <a href="https://finance.yahoo.com/quote/%5ERUT/" target="_blank" rel="noopener noreferrer">Russell 2000</a>
+      oli 2 751,26 pisteessä (<span class="up">+0,04 %</span>).
+    </p>
+    <p>
+      Yksittäisistä teknologiayhtiöistä <a href="https://finance.yahoo.com/quote/GOOGL/" target="_blank" rel="noopener noreferrer">Alphabet</a> nousi 295,16 dollariin
+      (<span class="up">+7,35 %</span>), <a href="https://finance.yahoo.com/quote/TSLA/" target="_blank" rel="noopener noreferrer">Tesla</a> 413,73 dollariin
+      (<span class="up">+3,43 %</span>), <a href="https://finance.yahoo.com/quote/AVGO/" target="_blank" rel="noopener noreferrer">Broadcom</a> 324,30 dollariin
+      (<span class="up">+3,83 %</span>) ja <a href="https://finance.yahoo.com/quote/NVDA/" target="_blank" rel="noopener noreferrer">Nvidia</a> 152,55 dollariin
+      (<span class="up">+1,37 %</span>). Alphabetin nousua selitettiin saatavilla olevan tiedon mukaan tekoälyosakkeiden elpymisellä ja viikonlopun
+      uutisella, jonka mukaan Google haluaa vuokrata lisää laskentakapasiteettia.
+      <a href="https://finance.yahoo.com/quote/MSFT/" target="_blank" rel="noopener noreferrer">Microsoft</a> sen sijaan laski 487,20 dollariin
+      (<span class="down">−1,15 %</span>) ja <a href="https://finance.yahoo.com/quote/AAPL/" target="_blank" rel="noopener noreferrer">Apple</a>
+      354,00 dollariin (<span class="down">−1,27 %</span>). <a href="https://finance.yahoo.com/quote/AMZN/" target="_blank" rel="noopener noreferrer">Amazon</a>
+      oli 258,74 dollarissa (<span class="up">+1,82 %</span>) ja <a href="https://finance.yahoo.com/quote/META/" target="_blank" rel="noopener noreferrer">Meta</a>
+      633,47 dollarissa (<span class="up">+0,72 %</span>).
+    </p>
+    <p>
+      Volatiliteettia kuvaava <a href="https://finance.yahoo.com/quote/%5EVIX/" target="_blank" rel="noopener noreferrer">VIX-indeksi</a> oli 21,96
+      (<span class="down">−7,77 %</span>), eli markkinoiden hermostuneisuus oli selvästi laantunut edellisen päivän päätöksessä.
+    </p>
+    <p class="note">
+      Yksittäisten yhtiöiden ja indeksien luvut ovat maanantain 30.11.2026 päätöslukuja; Yhdysvaltain pörssi ei ollut vielä avautunut.
+    </p>
+  </section>
+
+  <section>
+    <h2>Raaka-aineet</h2>
+    <p>
+      Öljyn hinta oli selvässä nousussa Aasian johdannaiskaupankäynnissä ja Globexissa.
+      <a href="https://finance.yahoo.com/quote/BZ%3DF/" target="_blank" rel="noopener noreferrer">Brent-raakaöljy</a> oli 89,77 dollarissa
+      (<span class="up">+2,06 %</span>) ja <a href="https://finance.yahoo.com/quote/CL%3DF/" target="_blank" rel="noopener noreferrer">WTI-raakaöljy</a>
+      84,07 dollarissa (<span class="up">+2,03 %</span>).
+    </p>
+    <p>
+      <a href="https://finance.yahoo.com/quote/GC%3DF/" target="_blank" rel="noopener noreferrer">Kulta</a> oli 3 670,50 dollarissa
+      (<span class="up">+0,13 %</span>) ja <a href="https://finance.yahoo.com/quote/HG%3DF/" target="_blank" rel="noopener noreferrer">kupari</a>
+      5,5925 dollarissa (<span class="up">+0,85 %</span>). Saatavilla olevan tiedon mukaan kupari koki kuitenkin marraskuussa
+      heikoimman kuukautensa 15 vuoteen.
+    </p>
+  </section>
+
+  <section>
+    <h2>Valuutat ja päivän talouskalenteri</h2>
+    <p>
+      <a href="https://finance.yahoo.com/quote/EURUSD%3DX/" target="_blank" rel="noopener noreferrer">EUR/USD</a> oli 1,0894
+      (<span class="up">+0,07 %</span>) ja <a href="https://finance.yahoo.com/quote/USDJPY%3DX/" target="_blank" rel="noopener noreferrer">USD/JPY</a>
+      159,956 (<span class="up">+0,25 %</span>). <a href="https://finance.yahoo.com/quote/EURSEK%3DX/" target="_blank" rel="noopener noreferrer">EUR/SEK</a>
+      oli puolestaan 11,195 (<span class="down">−0,03 %</span>).
+      Kryptovaluutoista <a href="https://finance.yahoo.com/quote/BTC-USD/" target="_blank" rel="noopener noreferrer">Bitcoin</a> oli 60 498,34 dollarissa
+      (<span class="up">+0,85 %</span>).
+    </p>
+    <p>
+      Korkomarkkinalla <a href="https://finance.yahoo.com/quote/%5ETNX/" target="_blank" rel="noopener noreferrer">Yhdysvaltain 10-vuotisen valtionlainan
+      korkotuotto</a> oli 4,923 %. Sen yhteydessä on merkitty poikkeuksellisen suuri liike, jonka taustaa ei ole vahvistettu; saatavilla olevan tiedon
+      mukaan korkotuotto on kuitenkin ollut laskusuunnassa lokakuun huippunsa jälkeen, vaikka inflaatioluvut ovat olleet odotettua vahvempia.
+    </p>
+    <p class="note">
+      Päivän talouskalenterista ei ole saatavilla vahvistettua tietoa. Euroopan ja Helsingin pörssit avautuvat klo 10.00 Suomen aikaa.
+    </p>
+  </section>
+
+<section style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:22px 24px;margin:34px 0 10px;">
+  <h2 style="margin:0 0 10px;border:none;padding:0;color:#0f172a;font-size:1.3rem;">Etusivujen kärkiteemat ja niiden vaikutus pörssiavaukseen</h2>
+  <p style="margin:0 0 16px;color:#475569;font-size:.95rem;">Näkyvyys on mitattu etusivujen ja uutissyötteiden perusteella 1.12.2026 kello 09.00 Helsingin aikaa. Pisteet kuvaavat sitä, kuinka moni media ja syöte toistaa teemaa ja kuinka tuoreita uutiset ovat. Ne eivät kerro kurssien suunnasta; suunta on luettu alla olevista kurssiluvuista.</p>
+  <div style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;font-size:.92rem;">
+      <thead>
+        <tr style="background:#e2e8f0;text-align:left;">
+          <th style="padding:8px;border:1px solid #cbd5e1;">Teema</th>
+          <th style="padding:8px;border:1px solid #cbd5e1;">Näkyvyys</th>
+          <th style="padding:8px;border:1px solid #cbd5e1;">Tuoreus</th>
+          <th style="padding:8px;border:1px solid #cbd5e1;">Välittyminen</th>
+          <th style="padding:8px;border:1px solid #cbd5e1;">Arvio avausvaikutuksesta</th>
+          <th style="padding:8px;border:1px solid #cbd5e1;">Mitä avauksessa pitää nähdä</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Tekoäly ja sen rahoitus</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">vahva (99 p.)</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">tuorein 1 h sitten</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Nasdaq 100 -futuurit, S&amp;P 500 ja puolijohteet; Helsingissä teknologia ja Nokian alihankkijat</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">kohtalainen: futuurit eivät vahvista uutisvirran optimismia, joten vaikutus jää valikoivaksi ja teknologiakeskeiseksi</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Nasdaq 100 -futuurin suunta sekä Nvidian ja Broadcomin avaus; Alphabetin edellisen päivän nousun jatkuminen</td>
+        </tr>
+        <tr>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Kiina ja Aasia</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">kohtalainen (41 p.)</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">tuorein alle 1 h sitten</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Hang Seng ja Shanghai; Euroopassa luksus, konepajat ja kupari</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">kohtalainen: Korean ja Taiwanin teknologiaveto ei tartu manner-Kiinaan, joten Euroopan avaus saa ristiriitaisen signaalin</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Hang Sengin ja Shanghain suunta sekä kuparin noteeraus 5,5925 (+0,85 %)</td>
+        </tr>
+        <tr>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Valuutat</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">heikko (35 p.)</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">tuorein 1 h sitten</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">EUR/USD ja dollarimääräiset raaka-aineet; vientiyhtiöt Helsingissä</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">heikko: EUR/USD 1,0894 (+0,07 %) on lähes muuttumaton eikä anna itsenäistä ajuria</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">EUR/USD:n pysyminen 1,09 tuntumassa ja dollarin suunta USA:n avauksessa</td>
+        </tr>
+        <tr>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Öljy ja energia</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">heikko (30 p.)</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">tuorein 2 h sitten</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Öljyn hinta ja energialuokka; vaikuttaa inflaatiokuvaan ja sitä kautta korkoihin</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">kohtalainen: Brent +2,06 % ja WTI +2,03 % nostavat energiaa, mutta teeman näkyvyys on vähäinen</td>
+          <td style="padding:8px;border:1px solid #cbd5e1;">Brentin pysyminen yli 89 dollarin ja energialuokan avaus</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="color:#0f172a;">Miten kärkiajurit vaikuttavat avaukseen</h3>
+  <p>Tekoäly on selvästi päivän näkyvin teema: 16 mediaa, 19 uutista ja tuorein osuma tunnin takaa. Kurssikuva on kuitenkin selvästi uutisvirtaa varovaisempi. Nasdaq 100 -futuurit ovat 27&nbsp;065 pisteessä eli 0,13&nbsp;% miinuksella ja S&amp;P 500 -futuurit 7&nbsp;356,5 pisteessä 0,07&nbsp;% plussalla. Kansainvälinen talousmedia kuvasi aamulla teknologiafutuurien nousseen lähelle prosenttia, mutta toteutunut futuuriluku ei tue tätä kuvaa. Ristiriita on syytä huomata: uutisten sävy on selvästi myönteisempi kuin se, mitä futuurit juuri nyt hinnoittelevat. Edellisen istunnon yksittäisistä osakkeista Alphabet nousi 7,35&nbsp;% ja Broadcom 3,83&nbsp;%, kun taas Microsoft laski 1,15&nbsp;% ja Apple 1,27&nbsp;%. Liike on siis hajautunutta, ei koko sektorin yhteinen.</p>
+  <p>Aasian kuva on kahtiajakautunut. KOSPI sulkeutui 5&nbsp;284,58 pisteeseen (+1,21&nbsp;%) ja Nikkei 225 60&nbsp;355,85 pisteeseen (+0,47&nbsp;%), kun taas Hang Seng on auki 22&nbsp;759,68 pisteessä (-0,62&nbsp;%), Shanghai Composite 3&nbsp;648,41 pisteessä (-0,71&nbsp;%) ja CSI 300 4&nbsp;077,28 pisteessä (-0,90&nbsp;%). Sirukysyntä nostaa Koreaa ja Taiwania, mutta manner-Kiina ja Hongkong eivät lähde mukaan. Euroopan avaukselle tämä antaa kaksijakoisen pohjan: teknologia saa tukea, mutta sykliset ja Kiina-riippuvaiset alat eivät.</p>
+  <p>Raaka-aineissa öljy on päivän selvin liike. Brent on 89,77 dollarissa (+2,06&nbsp;%) ja WTI 84,07 dollarissa (+2,03&nbsp;%), kun Lähi-idän häiriöt painavat enemmän kuin ylitarjonnan huolet. Kupari on 5,5925 (+0,85&nbsp;%) ja kulta 3&nbsp;670,5 (+0,13&nbsp;%). Helsingissä edellisen istunnon kärjessä olivat Nokia (+5,63&nbsp;%), Finnair (+4,17&nbsp;%) ja Wärtsilä (+2,81&nbsp;%), kun OMX Helsinki 25 päätyi 6&nbsp;091,40 pisteeseen (+0,52&nbsp;%). Korkopuolella Yhdysvaltain 10 vuoden korkotuotto näkyy 4,923:ssa, mutta sen yhteydessä raportoitu prosenttimuutos on poikkeuksellisen suuri eikä istu muuhun korkokuvaan; lukua kannattaa kohdella varauksella.</p>
+
+  <h3 style="color:#0f172a;">Onko jo hinnoiteltu?</h3>
+  <p>Tekoälyteema on kaikkialla, mutta futuurit eivät ole liikkuneet samaan suuntaan kuin uutisotsikot antavat ymmärtää. Tämä viittaa siihen, että merkittävä osa myönteisestä uutisvirrasta on jo hinnoiteltu edellisen istunnon nousussa ja että jäljellä oleva avausvaikutus on pienempi kuin näkyvyys antaa olettaa. Markkina näyttää odottavan lisätietoa ennen kuin se ottaa näkemystä: Nvidian toimitusjohtajan kongressikuuleminen torstaina ja perjantain työllisyysraportti ovat seuraavat laukaisijat. Öljyn nousu on sitä vastoin tuore ja osin vielä hinnoittelematta, mutta sen paino indeksitasolla on rajallinen.</p>
+
+  <h3 style="color:#0f172a;">Mitä avauksessa pitää nähdä</h3>
+  <ul>
+    <li>Kääntyykö Nasdaq 100 -futuuri selvästi plussalle vai jääkö se nykyisen 0,13&nbsp;%:n laskun tuntumaan.</li>
+    <li>Jatkuuko Alphabetin ja Broadcomin eilinen vahvuus vai leviääkö lasku Microsoftiin ja Appleen.</li>
+    <li>Pysyykö Hang Seng 22&nbsp;700 pisteen tuntumassa vai syveneekö Kiinan ja Hongkongin heikkous.</li>
+    <li>Kestääkö Brent yli 89 dollarin, ja nouseeko energialuokka Euroopassa.</li>
+    <li>Jatkaako Nokia Helsingissä eilisen 5,63&nbsp;%:n nousun jälkeen vai syntyykö voittojen kotiutusta.</li>
+  </ul>
+
+  <p style="font-size:.85rem;color:#475569;">Lähteet: <a href="https://www.nasdaq.com/articles/move-over-nvidia-top-wall-street-bank-thinks-best-ai-stock-buy-now" target="_blank" rel="noopener noreferrer">Nasdaq: Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now</a> · <a href="https://www.nasdaq.com/articles/sp-500-just-flashed-rare-signal-7th-time-century-could-worst-be-behind-us" target="_blank" rel="noopener noreferrer">Nasdaq: The S&amp;P 500 Just Flashed a Rare Signal for the 7th Time This Century</a> · <a href="https://yle.fi/a/74-20259847?origin=rss" target="_blank" rel="noopener noreferrer">Yle: Analyysi: Pohjois-Korealla on kolmiodraama Kiinan ja Venäjän kanssa</a> · <a href="https://yle.fi/a/74-20259850?origin=rss" target="_blank" rel="noopener noreferrer">Yle: YK: Inhimillinen kehitys on jumissa</a> · <a href="https://www.nasdaq.com/articles/prediction-these-2-consumer-stocks-will-beat-sp-500-2027-heres-why-id-buy-them-now" target="_blank" rel="noopener noreferrer">Nasdaq: Prediction: These 2 Consumer Stocks Will Beat the S&amp;P 500 in 2027</a></p>
+  <p style="font-size:.85rem;color:#64748b;">Tämä osio on markkina-analyysia ja arvio avauksen kulusta, ei sijoitusneuvontaa. Kurssiluvut ovat mittaushetken tilanteen mukaisia ja voivat muuttua ennen kaupankäynnin alkua.</p>
+</section>
+<details style="max-width:1040px;margin:-22px auto 34px;padding:0 16px;font-size:.8rem;color:#64748b;line-height:1.55;"><summary style="cursor:pointer;color:#475569;font-weight:600;">Mistä näkyvyyspisteet muodostuvat?</summary><p style="margin:8px 0 0;">Näkyvyyspisteet (0–100) lasketaan neljästä osasta: kuinka moni eri media toistaa samaa teemaa (55 %), kuinka monessa eri uutissyötteessä se esiintyy (20 %), kuinka monta uutista siitä on (15 %) ja kuinka tuorein uutinen on (10 %).</p><p style="margin:6px 0 0;">Täydet osapisteet tulevat 12 eri mediasta, 4 eri syötteestä, 20 uutisesta ja alle vuorokauden tuoreudesta. Sanalliset luokat: <strong>vahva</strong> 60 p. tai enemmän, <strong>kohtalainen</strong> 40–59 p., <strong>heikko</strong> 25–39 p. Alle 25 pisteen teemoja ei näytetä.</p><p style="margin:6px 0 0;">Pisteet mittaavat huomiota, eivät kurssien suuntaa: nousun tai laskun ratkaisee aina kurssiluku. Saman otsikon toistot eri syötteissä on poistettu, ja yli 30 tuntia vanhat uutiset on jätetty laskennan ulkopuolelle. Jos kaksi kärkiteemaa kertoo samasta asiasta, ne on yhdistetty yhdeksi riviksi taulukossa.</p></details>
+<section style="background:#fffbeb;border:2px dashed #f59e0b;border-radius:12px;padding:22px 24px;margin:34px 0 10px;"><h2 style="margin:0 0 12px;border:none;padding:0;color:#92400e;font-size:1.3rem;">Spekulaatio: miten Eurooppa aukeaa ja miten kurssit kehittyvät avauksen jälkeen</h2><div style="background:#fef3c7;border-radius:8px;padding:10px 14px;font-weight:600;color:#78350f;margin-bottom:16px;font-size:.95rem;">Tämä osio on toimittajan spekulaatiota, ei sijoitusneuvontaa eikä ennuste.</div>
+
+<p>Aamun futuurit antavat Euroopalle varovaisen myönteisen kuvan. <a href="https://finance.yahoo.com/quote/ES%3DF/" target="_blank" rel="noopener noreferrer">S&amp;P 500 -futuuri</a> on klo 08:50 aikaan 7356,5 eli +0,07 %, kun taas <a href="https://finance.yahoo.com/quote/NQ%3DF/" target="_blank" rel="noopener noreferrer">Nasdaq 100 -futuuri</a> on 27065 eli -0,13 %. Aasian päivä oli kaksijakoinen: <a href="https://finance.yahoo.com/quote/%5EN225/" target="_blank" rel="noopener noreferrer">Nikkei 225</a> sulkeutui +0,47 % ja <a href="https://finance.yahoo.com/quote/%5EKS11/" target="_blank" rel="noopener noreferrer">KOSPI</a> +1,21 %, mutta <a href="https://finance.yahoo.com/quote/%5EHSI/" target="_blank" rel="noopener noreferrer">Hang Seng</a> oli klo 08:45 aikaan -0,62 % ja <a href="https://finance.yahoo.com/quote/000001.SS/" target="_blank" rel="noopener noreferrer">Shanghai Composite</a> -0,71 %. USA:n edellinen päätös oli vahva: <a href="https://finance.yahoo.com/quote/%5EGSPC/" target="_blank" rel="noopener noreferrer">S&amp;P 500</a> +0,65 % ja <a href="https://finance.yahoo.com/quote/%5EIXIC/" target="_blank" rel="noopener noreferrer">Nasdaq Composite</a> +1,45 %. Öljyn nousu (<a href="https://finance.yahoo.com/quote/BZ%3DF/" target="_blank" rel="noopener noreferrer">Brent</a> +2,06 %, <a href="https://finance.yahoo.com/quote/CL%3DF/" target="_blank" rel="noopener noreferrer">WTI</a> +2,03 %) tukee energiasektoria. Arvioni mukaan Eurooppa avautuu lähelle eilistä tasoa, hieman plussalle, ja teknologia- sekä puolijohdeosakkeet johtavat. <a href="https://finance.yahoo.com/quote/%5EOMXH25/" target="_blank" rel="noopener noreferrer">OMX Helsinki 25</a> sulkeutui eilen +0,52 %, joten lähtökohta on vakaa.</p>
+
+<p>Avauksen jälkeen ensimmäisten 15–60 minuutin aikana on tyypillistä, että gap täytetään osittain, jos avaus on selvästi yli eilisen tason. Mikäli teknologia jatkaa veturina, nousu voi kuitenkin kestää. Sektoritasolla puolijohde- ja tekoälyosakkeet voisivat johtaa, kun taas kiinteistö- ja korkosensitiiviset yhtiöt jäävät jälkeen. Ensimmäiset makro- ja yhtiöuutiset alkavat vaikuttaa noin 15–30 minuutin kuluessa. Likviditeetti on avaushuutokaupassa ohuimmillaan, joten yksittäiset isot toimeksiannot voivat heilauttaa kursseja.</p>
+
+<p>Kolme skenaariota: Positiivinen, jos USA-futuurit kääntyvät selvemmin plussalle ja teknologia jatkaa – tämän kumoaisi <a href="https://finance.yahoo.com/quote/%5EVIX/" target="_blank" rel="noopener noreferrer">VIX-indeksin</a> uusi nousu. Neutraali, jos avaus on lähellä eilistä ja markkina odottaa uutisia – tämän kumoaisi yllättävä makroluku. Negatiivinen, jos Aasian heikkous tarttuu Eurooppaan ja öljyn nousu nostaa inflaatiopelkoja – tämän kumoaisi vahva USA-futuuri.</p>
+
+<p>Spekulatiivisena ideana voisi harkita teknologiapainotteista avausnousua hyödyntävää lyhyttä momentumia, jos Nasdaq 100 -futuuri kääntyy plussalle. Toinen idea on energiasektorin seuraaminen öljyn nousun jatkuessa. Kolmas on varovaisuus <a href="https://finance.yahoo.com/quote/NOKIA.HE/" target="_blank" rel="noopener noreferrer">Nokian</a> ja <a href="https://finance.yahoo.com/quote/FIA1S.HE/" target="_blank" rel="noopener noreferrer">Finnairin</a> kaltaisten eilisten nousijoiden kohdalla, jos avausgap jää täytettäväksi. Riskeinä ovat nopeat käänteet ja ohuen likviditeetin aiheuttamat liikkeet. Aikajänne on päivänsisäinen. Huomautan, että <a href="https://finance.yahoo.com/quote/%5ETNX/" target="_blank" rel="noopener noreferrer">US 10Y Treasury Yield</a> -rivillä näkyvä poikkeuksellinen muutos vaikuttaa anomalialta, joten siihen ei kannata nojata. Kyse on spekulaatiosta, ja toteutunut kehitys voi poiketa siitä merkittävästi.</p>
+</section>
+</div>
+</body>
+</html>
