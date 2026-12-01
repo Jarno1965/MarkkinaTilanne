@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venäjä puhuu – mistä Venäjällä ja Valko-Venäjällä keskustellaan nyt</title>
+<style>
+  :root{
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --text:#1f2430;
+    --muted:#5b6472;
+    --ru:#1f4e8c;
+    --ru-soft:#e8f0fb;
+    --by:#8a1f2b;
+    --by-soft:#f7e9ea;
+    --by-green:#2f6b3a;
+    --border:#e2e6ec;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.65;
+    font-size:17px;
+  }
+  .wrap{
+    max-width:920px;
+    margin:0 auto;
+    padding:28px 18px 60px;
+  }
+  header.top{
+    background:linear-gradient(135deg,#1f4e8c 0%,#2f6b3a 100%);
+    color:#fff;
+    border-radius:16px;
+    padding:30px 26px;
+    margin-bottom:26px;
+    box-shadow:0 6px 20px rgba(31,78,140,.18);
+  }
+  header.top h1{
+    margin:0 0 10px;
+    font-size:1.75rem;
+    line-height:1.25;
+  }
+  header.top .period{
+    font-size:.95rem;
+    opacity:.92;
+    margin:0;
+  }
+  .highlight{
+    background:#fff8e6;
+    border-left:6px solid #e0a800;
+    border-radius:12px;
+    padding:20px 22px;
+    margin-bottom:30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.04);
+  }
+  .highlight h2{
+    margin:0 0 10px;
+    font-size:1.15rem;
+    color:#8a6a00;
+  }
+  .highlight p{margin:0;}
+  section.country{
+    background:var(--card);
+    border-radius:16px;
+    padding:26px 24px;
+    margin-bottom:30px;
+    box-shadow:0 3px 14px rgba(0,0,0,.05);
+    border-top:6px solid var(--border);
+  }
+  section.ru{border-top-color:var(--ru);}
+  section.by{border-top-color:var(--by);}
+  section.country > h2{
+    margin:0 0 6px;
+    font-size:1.4rem;
+  }
+  section.ru > h2{color:var(--ru);}
+  section.by > h2{color:var(--by);}
+  .country-sub{
+    color:var(--muted);
+    font-size:.92rem;
+    margin:0 0 20px;
+  }
+  h3{
+    font-size:1.08rem;
+    margin:24px 0 8px;
+    padding-bottom:6px;
+    border-bottom:1px solid var(--border);
+  }
+  section.ru h3{color:var(--ru);}
+  section.by h3{color:var(--by-green);}
+  p{margin:0 0 12px;}
+  .note{
+    background:var(--ru-soft);
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:.95rem;
+    color:#2a3a52;
+  }
+  section.by .note{
+    background:var(--by-soft);
+    color:#5c1a22;
+  }
+  .sources{
+    background:var(--card);
+    border-radius:16px;
+    padding:26px 24px;
+    box-shadow:0 3px 14px rgba(0,0,0,.05);
+  }
+  .sources h2{
+    margin:0 0 18px;
+    font-size:1.35rem;
+  }
+  .sources h3{
+    font-size:1.05rem;
+    margin:22px 0 12px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:6px;
+  }
+  .sources h3.ru{color:var(--ru);}
+  .sources h3.by{color:var(--by);}
+  ul.src-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+  }
+  ul.src-list li{
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:14px 16px;
+    margin-bottom:12px;
+    background:#fbfcfe;
+  }
+  ul.src-list li .orig{
+    font-weight:600;
+    display:block;
+    margin-bottom:4px;
+  }
+  ul.src-list li .trans{
+    color:var(--muted);
+    font-size:.92rem;
+    display:block;
+    margin-bottom:8px;
+  }
+  ul.src-list li .meta{
+    font-size:.85rem;
+    color:var(--muted);
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 14px;
+    margin-bottom:6px;
+  }
+  .badge{
+    display:inline-block;
+    font-size:.75rem;
+    padding:2px 9px;
+    border-radius:20px;
+    font-weight:600;
+    letter-spacing:.02em;
+  }
+  .badge.state{background:#fde8e8;color:#a02020;}
+  .badge.indep{background:#e6f2ea;color:#1f6b3a;}
+  .badge.exile{background:#e8eefb;color:#1f4e8c;}
+  ul.src-list li a{
+    color:var(--ru);
+    word-break:break-all;
+    font-size:.88rem;
+    text-decoration:none;
+  }
+  ul.src-list li a:hover{text-decoration:underline;}
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:.85rem;
+    margin-top:34px;
+  }
+  @media (max-width:600px){
+    body{font-size:16px;}
+    header.top h1{font-size:1.35rem;}
+    .wrap{padding:18px 12px 44px;}
+    section.country{padding:20px 16px;}
+  }
+</style>
+</head>
+<body>
+<div style="background:#f1f5f9;border-bottom:1px solid #cbd5e1;color:#475569;font:14px/1.4 Arial,sans-serif;padding:8px 16px;text-align:center;">Raportti luotu: tiistai 1.12.2026 klo 09:00:06</div>
+<div class="wrap">
+
+  <header class="top">
+    <h1>Venäjä puhuu – mistä Venäjällä ja Valko-Venäjällä keskustellaan nyt</h1>
+    <p class="period">Katsaus kattaa ajanjakson 1.11.2026 – 1.12.2026 (viimeiset 30 vuorokautta).</p>
+  </header>
+
+  <div class="highlight">
+    <h2>Kuukauden polttavimmat puheenaiheet</h2>
+    <p>
+      Venäjällä kuukauden kovin arkipuheenaihe on raha ja sen riittävyys: hintojen nousu, köyhimpien
+      kansalaisten ostovoima sekä se, miten alueet säästävät sosiaalimenoista samalla kun rahaa ohjataan
+      sotamenoihin. Erityisesti keskustelua herättävät viivästyneet palkat, heikkenevät julkiset palvelut
+      ja ehdotus erillisestä köyhäindeksistä inflaation mittaamiseen. Valko-Venäjältä ei tämän katsauksen
+      lähdeaineistossa löytynyt yhtään luotettavaa, 30 vuorokauden aikavälille ajoittuvaa yksilöityä
+      uutisjuttua, joten maan osalta katsaus jää tällä kertaa ohuemmaksi ja se on kerrottu avoimesti.
+    </p>
+  </div>
+
+  <!-- ================= VENÄJÄ ================= -->
+  <section class="country ru">
+    <h2>Osa 1 – Venäjä</h2>
+    <p class="country-sub">Venäjän mediakentällä kuuluu nyt kaksi hyvin erilaista ääntä: valtiomyönteinen valtamedia ja maanpaossa toimivat riippumattomat toimitukset.</p>
+
+    <h3>Arki, perhe ja yhteiskunta</h3>
+    <p>
+      Arjen puheenaiheissa korostuu selviytyminen. Maanpaossa toimiva Radio Svoboda (venäjäksi Свобода)
+      kertoo jutussaan <em>”Minulla ei ole millä ruokkia lapsia”</em> siitä, miten venäläiset alueet
+      säästävät ihmisistä. Jutussa kuvataan muun muassa jakutialainen lämmittäjä, joka lämmittää
+      kylän taloja 12 tuntia vuorokaudessa lähes kolmen kuukauden ajan ilman palkkaa, sekä Kuzbassin
+      päiväkotityöntekijä, joka hoitaa kahta lapsiryhmää yhtä aikaa. Opettajat menettävät lisiään ja
+      alueet myöntävät, ettei rahaa riitä aiempiin sitoumuksiin. Jutun mukaan alueet samaan aikaan
+      kohdistavat miljardeja ruplia sotatoimien osallistujille ja heidän perheilleen, joskus suoraan
+      siviiliohjelmista siirtäen.
+    </p>
+    <p>
+      Yksittäisenä esimerkkinä Svoboda nostaa esiin Jakutian asunto- ja kunnallistalouden
+      valtionyhtiön, jonka palkkavelka oli keväällä 2026 jopa 743 miljoonaa ruplaa. Marraskuun alussa
+      työntekijöiden puolisot vaativat uusien velkojen maksamista, ja ministeri Sergei Kirovin mukaan
+      12. marraskuuta 17:ssä 28:sta yhtiön haarasta oli yhä maksamatta syyskuun toisen puoliskon
+      palkkoja.
+    </p>
+
+    <h3>Toimeentulo, hinnat ja talous</h3>
+    <p>
+      Hintojen ja inflaation mittaaminen on noussut Venäjällä konkreettiseksi puheenaiheeksi.
+      Valtiomyönteinen uutissivusto News.ru kertoo, että duuman kommunistisen puolueen (KPRF) ryhmä
+      on ehdottanut Rosstatin inflaatiomenetelmän uudistamista. Ehdotuksen mukaan luotaisiin erillinen
+      kuluttajahintaindeksi niille massatuotteille, joita sosiaalisesti heikoimmassa asemassa olevat
+      väestöryhmät ostavat – käytännössä päivittäistavaroille, lääkkeille ja kunnallispalveluille.
+      Vetoomus on lähetetty talouskehitysministeri Maksim Rešetnikoville.
+    </p>
+    <p>
+      News.ru siteeraa kansanedustaja Afoninia, jonka mukaan Rosstat tutkii kuukausi-indeksissään
+      558 eri nimikettä leivästä ja vihanneksista aina kodinkoneisiin, hierontakäynteihin ja
+      merenrantalomamatkoihin. Afoninin mukaan tammikuussa 2026 elintarvikkeiden osuus venäläisten
+      talousarvioista ylitti 39 prosenttia, ja pienituloisilla osuus on selvästi suurempi. Hänen
+      esimerkkinsä mukaan perunan 15 prosentin hinnannousu tuntuu pienituloisen arjessa paljon
+      kovemmin kuin auton viiden prosentin kallistuminen. Samassa jutussa kerrotaan, että
+      ensimmäinen varapuheenjohtaja Igor Igošin on ilmoittanut Venäjän alkavan seurata 24
+      sosiaalisesti merkittävän tuotteen hintoja 1. tammikuuta 2027 alkaen.
+    </p>
+    <p>
+      Svobodan jutussa puolestaan arvioidaan, että vaikka joidenkin budjettikohtien nimellissummat
+      kasvavat, inflaatio syö ostovoimaa: sairaalat voivat ostaa samalla rahalla vähemmän lääkkeitä
+      ja tarvikkeita. Jutun mukaan valtio siirtää yhä enemmän kuluja kansalaisille verojen,
+      kunnallistalouden tariffien sekä itse maksettavan terveydenhuollon ja koulutuksen kautta.
+    </p>
+
+    <h3>Politiikka ja julkiset kiistat</h3>
+    <p>
+      Hyväksytyssä lähdeaineistossa suurpolitiikka näkyy lähinnä talous- ja sosiaalipolitiikan
+      kautta. Keskeinen jännite on se, miten sotamenot ja siviilimenot asetetaan vastakkain:
+      Svobodan haastattelemat asiantuntijat kuvaavat, että valtion kolmen vuoden prioriteetti on
+      sota, ei sosiaalinen ja taloudellinen kehitys. Tämä näkyy heidän mukaansa sosiaalipalvelujen
+      laadun heikkenemisenä, teknologisen kehityksen hidastumisena ja infrastruktuurin
+      rapistumisena.
+    </p>
+    <p class="note">
+      Huomio: Tässä katsauksessa ei ollut käytettävissä riittävästi hyväksyttyjä, 30 vuorokauden
+      aikavälille ajoittuvia venäläisiä uutisjuttuja, jotka käsittelisivät esimerkiksi vaaleja,
+      lainsäädäntökiistoja tai suuria poliittisia tapahtumia. Siksi politiikkaosion painotus jää
+      talous- ja sosiaalipolitiikkaan.
+    </p>
+
+    <h3>Mediakentän äänet</h3>
+    <p>
+      Venäjän mediakenttä on jakautunut kahtia. Valtiolliset ja valtiomyönteiset mediat (kuten
+      News.ru, RIA, TASS, AiF, MK, Komsomolskaja Pravda, Lenta.ru) raportoivat pääosin
+      hallinnon aloitteista ja lainsäädäntötyöstä. Maanpaossa toimivat riippumattomat toimitukset
+      (kuten Radio Svoboda, Meduza, Novaja Gazeta Europe, Važnyje istorii, Verstka, Proekt ja
+      The Insider) keskittyvät puolestaan alueiden arjen ongelmiin, palkkavelkoihin ja
+      sosiaalimenojen leikkauksiin. Riippumattomien toimitusten työtä vaikeuttaa se, että ne on
+      leimattu Venäjällä ”ulkomaiseksi agentiksi” ja niiden sivustoja on estetty.
+    </p>
+  </section>
+
+  <!-- ================= VALKO-VENÄJÄ ================= -->
+  <section class="country by">
+    <h2>Osa 2 – Valko-Venäjä</h2>
+    <p class="country-sub">Valko-Venäjän osalta tämän katsauksen lähdeaineisto ei tuottanut yhtään hyväksyttyä, ajantasaista yksilöityä uutisjuttua.</p>
+
+    <h3>Arki, perhe ja yhteiskunta</h3>
+    <p>
+      Tähän katsaukseen ei löytynyt yhtään valkovenäläistä uutisjuttua, jonka julkaisupäivä olisi
+      ollut selvästi 1.11.–1.12.2026 välillä ja joka olisi käsitellyt valkovenäläisten arkea,
+      perhettä tai yhteiskunnallisia ilmiöitä. Hakutuloksissa oli useita Zerkalon, Reform.news'in
+      ja Euroradio.fm:n juttuja, mutta niiden julkaisuajankohta sijoittuu selvästi aiemmalle
+      vuodelle 2026 (esimerkiksi tammi–toukokuu 2026) tai vuodelle 2025, joten ne on hylätty
+      aikarajauksen vuoksi.
+    </p>
+
+    <h3>Toimeentulo, hinnat ja talous</h3>
+    <p>
+      Myöskään toimeentuloa, hintoja tai taloutta koskevia ajantasaisia valkovenäläisiä juttuja ei
+      ollut käytettävissä hyväksyttävällä aikavälillä. Hakutuloksissa esiintyi esimerkiksi
+      Zerkalon juttu kymmenen vuoden takaisesta denominaatiosta sekä juttuja kunnallistalouden
+      tariffeista, mutta näiden julkaisuajankohta ei osu marraskuulle 2026.
+    </p>
+
+    <h3>Politiikka ja julkiset kiistat</h3>
+    <p>
+      Politiikan osalta ei löytynyt yhtään hyväksyttyä, tuoretta valkovenäläistä uutisjuttua.
+      Hakutuloksissa oli viitteitä esimerkiksi Koordinointineuvoston vaaleihin liittyvään
+      keskusteluun, mutta kyseiset jutut ajoittuvat kevääseen 2026, eivät katsauksen
+      aikavälille.
+    </p>
+
+    <h3>Mediakentän äänet</h3>
+    <p>
+      Valko-Venäjän mediakenttä jakautuu valtiollisiin tai valtiomyönteisiin medioihin (esimerkiksi
+      BELTA, SB.by, News.by) ja riippumattomiin tai maanpaossa toimiviin medioihin (esimerkiksi
+      Zerkalo, Naša Niva, Belsat, Reform.news, Radio Svaboda, EuroRadio, Onliner). Tässä
+      katsauksessa ei kuitenkaan ollut käytettävissä yhtään yksilöityä, aikarajaukseen osuvaa
+      juttua kummastakaan ryhmästä, joten maan ajankohtaisista puheenaiheista ei voida tällä
+      lähdeaineistolla esittää luotettavaa kuvausta.
+    </p>
+
+    <p class="note">
+      Avoimuus: Koska hyväksyttyjä valkovenäläisiä lähteitä ei ollut, tämä osio jää sisällöllisesti
+      tyhjäksi. Emme esitä arvioita emmekä oletuksia maan puheenaiheista ilman lähdetukea.
+    </p>
+  </section>
+
+  <!-- ================= LÄHTEET ================= -->
+  <section class="sources">
+    <h2>Käytetyt lähteet</h2>
+
+    <h3 class="ru">Venäjä</h3>
+    <ul class="src-list">
+      <li>
+        <span class="orig">Афонин предложил создать отдельный индекс цен для малообеспеченных граждан</span>
+        <span class="trans">(Afonin ehdotti erillisen hintaindeksin luomista pienituloisille kansalaisille)</span>
+        <div class="meta">
+          <span>Julkaistu: 18.11.2026</span>
+          <span class="badge state">valtiomyönteinen</span>
+        </div>
+        <a href="https://news.ru/vlast/v-rossii-mogut-izmenit-podhod-k-indeksacii-cen-na-edu" target="_blank" rel="noopener noreferrer">https://news.ru/vlast/v-rossii-mogut-izmenit-podhod-k-indeksacii-cen-na-edu</a>
+      </li>
+      <li>
+        <span class="orig">"Мне нечем кормить детей". Как российские регионы экономят на людях</span>
+        <span class="trans">(”Minulla ei ole millä ruokkia lapsia”. Miten venäläiset alueet säästävät ihmisistä)</span>
+        <div class="meta">
+          <span>Julkaistu: 26.11.2026</span>
+          <span class="badge exile">maanpaossa toimiva riippumaton</span>
+        </div>
+        <a href="https://www.svoboda.org/a/kak-rossiyskie-regiony-ekonomyat-na-lyudyah/33904720.html" target="_blank" rel="noopener noreferrer">https://www.svoboda.org/a/kak-rossiyskie-regiony-ekonomyat-na-lyudyah/33904720.html</a>
+      </li>
+    </ul>
+
+    <h3 class="by">Valko-Venäjä</h3>
+    <p style="color:var(--muted);font-size:.95rem;">
+      Ei hyväksyttyjä lähteitä. Kaikki hakutuloksissa esiintyneet valkovenäläiset jutut oli
+      julkaistu katsauksen 30 vuorokauden aikavälin ulkopuolella tai ne olivat tagi- ja
+      luettelosivuja, jotka on rajattu sääntöjen mukaisesti pois.
+    </p>
+  </section>
+
+  <footer>
+    Katsaus laadittu annettujen hakutulosten pohjalta. Vain hyväksytyt, aikarajaukseen osuvat
+    yksilöidyt uutisjutut on huomioitu.
+  </footer>
+
+</div>
+</body>
+</html>
